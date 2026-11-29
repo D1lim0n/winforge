@@ -352,7 +352,7 @@ const APPS = [
     note: "Первый запуск скачивает и готовит Android-образ — это долго и требует ~10 ГБ на диске. Дальше приложения стартуют почти мгновенно.",
     tags: ["android", "apk", "open source"],
     url: `${GH}/RoutineMiku/apkstart`,
-    win: { url: rel("RoutineMiku/apkstart", "v0.6.4", "ApkStart-0.6.4-Setup.exe"), file: "ApkStart-0.6.4-Setup.exe" },
+    win: { url: rel("RoutineMiku/apkstart", "v0.6.5", "ApkStart-0.6.5-Setup.exe"), file: "ApkStart-0.6.5-Setup.exe" },
     mac: null, macAlt: null,
     shots: ["shots/apkstart/win-1.png", "shots/apkstart/win-2.png"]
   },
@@ -362,7 +362,7 @@ const APPS = [
     about: "Современный клинер на WinUI 3: удаляет временные файлы, кэши браузеров и логи, понимает формат winapp2.ini от сообщества. Без рекламы, допродаж и «оптимизации реестра», которой не существует.",
     tags: ["очистка", "ccleaner", "open source"],
     url: `${GH}/builtbybel/FluentCleaner`,
-    win: { url: rel("builtbybel/FluentCleaner", "26.11.126", "FluentCleaner-win-x64.zip"), file: "FluentCleaner-win-x64.zip" },
+    win: { url: rel("builtbybel/FluentCleaner", "26.12.02", "FluentCleaner-win-x64.zip"), file: "FluentCleaner-win-x64.zip" },
     mac: null, macAlt: { name: "OnyX", url: "https://titanium-software.fr/en/onyx.html" },
     shots: ["shots/fluentcleaner/win-1.png"]
   },
@@ -370,7 +370,7 @@ const APPS = [
     slug: "streamtube", name: "Stream Tube", hint: "YouTube без рекламы", icon: "icons/streamtube.png", accent: "#ff2d78", cat: "utils",
     tag: "Нативный клиент YouTube на Rust: без рекламы и трекеров.",
     about: "Проигрывает видео напрямую через mpv, поэтому реклама и промо-блоки не загружаются вовсе. Из коробки SponsorBlock, DeArrow и Return YouTube Dislike, есть подписки, Shorts и поиск.",
-    note: "Сборки пока в статусе alpha, версия помечена как prerelease. Версия для macOS собрана сообществом и помечена UNOFFICIAL.",
+    note: "Windows-версия уже стабильная, а сборка для macOS собрана сообществом, помечена UNOFFICIAL и отстаёт от неё.",
     tags: ["youtube", "rust", "open source"],
     url: `${GH}/Avaneesh-Inamdar/Stream-Tube-Desktop`,
     win: { url: rel("Avaneesh-Inamdar/Stream-Tube-Desktop", "v1.0.2", "StreamTube-1.0.2-setup.exe"), file: "StreamTube-1.0.2-setup.exe" },
@@ -394,8 +394,8 @@ const APPS = [
     note: "На телефон нужен APK из того же релиза (PhoneBox-0.9.29.apk), ссылка на странице релизов.",
     tags: ["android", "панель", "open source"],
     url: `${GH}/ersinkoc/phonebox`,
-    win: { url: rel("ersinkoc/phonebox", "v0.9.32", "PhoneBoxAgent-0.9.32-win-x64.zip"), file: "PhoneBoxAgent-0.9.32-win-x64.zip" },
-    mac: { url: rel("ersinkoc/phonebox", "v0.9.32", "PhoneBoxAgent-0.9.32-osx-arm64.zip"), file: "PhoneBoxAgent-0.9.32-osx-arm64.zip" },
+    win: { url: rel("ersinkoc/phonebox", "v0.10.0", "PhoneBoxAgent-0.10.0-win-x64.zip"), file: "PhoneBoxAgent-0.10.0-win-x64.zip" },
+    mac: { url: rel("ersinkoc/phonebox", "v0.10.0", "PhoneBoxAgent-0.10.0-osx-arm64.zip"), file: "PhoneBoxAgent-0.10.0-osx-arm64.zip" },
     shots: ["shots/phonebox/win-1.png", "shots/phonebox/win-2.png", "shots/phonebox/win-3.png", "shots/phonebox/win-4.png"]
   },
   {
@@ -440,6 +440,49 @@ const APPS = [
     win: { url: "https://xmod-static.xhubplay.com/upload/20250512115546/app_version/xmodhubInstaller__20250509_100700_channel100142.exe", file: "xmodhubInstaller__20250509_100700_channel100142.exe" },
     mac: null, macAlt: null,
     shots: ["shots/xmodhub/win-1.webp", "shots/xmodhub/win-2.webp", "shots/xmodhub/win-3.webp"]
+  },
+  {
+    slug: "oledengine", name: "OLED Engine", hint: "Защита OLED от выгорания", icon: "icons/oledengine.png", accent: "#c084fc", cat: "custom",
+    tag: "Гасит экран без действия и переключает HDR/SDR, чтобы панель не выгорала.",
+    about: "Следит за активностью отдельно по каждой категории: рабочий стол, обычная игра, соревновательная игра, пауза в видео — и приглушает экран через своё время простоя, вплоть до полного чёрного. Умеет отдельные зоны приглушения, гасить панель задач и браузер, переключать готовые профили HDR и SDR, считать накопленные часы до очистки пикселей и запускать автоматику для игр.",
+    note: "Портативная: exe можно положить в любую свою папку, настройки хранятся рядом в config. Автоматика с G-Sync требует NVIDIA Profile Inspector и прав администратора.",
+    tags: ["oled", "монитор", "open source"],
+    url: `${GH}/dxrksin/OLED-Engine`,
+    win: { url: rel("dxrksin/OLED-Engine", "v2.1.4", "OLED-Engine.exe"), file: "OLED-Engine.exe" },
+    mac: null, macAlt: null,
+    shots: ["shots/oledengine/win-1.png"]
+  },
+  {
+    slug: "prism", name: "Prism", hint: "Менеджер загрузок", icon: "icons/prism.png", accent: "#8b7dff", cat: "net",
+    tag: "Скачивает в 32 потока, забирает видео в MP4 или MP3.",
+    about: "Делит файл на 32 соединения и держит их занятыми до последнего байта, поэтому скорость вырастает в разы против браузера. Переживает обрыв, сон и выдёргивание кабеля — докачка продолжается с того же места. Ставит расширение в браузер, перехватывает ссылки, вытаскивает видео с выбором качества и звук в MP3, качает торренты, умеет очереди и расписания.",
+    note: "Есть портативная сборка. Расширение для Chrome и Firefox — отдельными архивами на той же странице релиза.",
+    tags: ["загрузки", "браузер", "open source"],
+    url: "https://prismdl.site",
+    win: { url: rel("FortoGraphy/prism-download-manager", "v1.2.11", "Prism_1.2.11_x64-setup.exe"), file: "Prism_1.2.11_x64-setup.exe" },
+    mac: { url: rel("FortoGraphy/prism-download-manager", "v1.2.11", "Prism_1.2.11_aarch64.dmg"), file: "Prism_1.2.11_aarch64.dmg" },
+    shots: ["shots/prism/win-1.png", "shots/prism/win-2.png", "shots/prism/win-3.png"]
+  },
+  {
+    slug: "zen", name: "Zen", hint: "Блокировка рекламы в системе", icon: "icons/zen.svg", accent: "#6f9dff", cat: "privacy",
+    tag: "Режет рекламу и трекеры во всех приложениях, а не только в браузере.",
+    about: "Поднимает локальный прокси и пропускает через него HTTP-запросы всех программ: баннеры, телеметрия и реклама внутри десктопных приложений отсекаются на уровне системы. Идёт с готовыми наборами фильтров, принимает hosts-файлы и правила EasyList, показывает в реальном времени, что и кем заблокировано.",
+    note: "При первом запуске попросит установить корневой сертификат — без него не видно HTTPS. Сертификат создаётся на твоём компьютере и никуда не отправляется.",
+    tags: ["реклама", "приватность", "open source"],
+    url: "https://irbis.sh/zen/",
+    win: { url: rel("irbis-sh/zen-desktop", "v0.31.1", "Zen-amd64-installer.exe"), file: "Zen-amd64-installer.exe" },
+    mac: { url: rel("irbis-sh/zen-desktop", "v0.31.1", "Zen-arm64.dmg"), file: "Zen-arm64.dmg" },
+    shots: ["shots/zen/win-1.png", "shots/zen/win-2.png"]
+  },
+  {
+    slug: "rustyfiles", name: "rustyfiles", hint: "Файловый менеджер", icon: "icons/rustyfiles.png", accent: "#ff7a3d", cat: "utils",
+    tag: "Проводник, который не зависает на больших папках и медленных дисках.",
+    about: "Список файлов, значки, превью и контекстное меню считаются в отдельных потоках, поэтому папка на 100 000 файлов или сетевой диск не подвешивают окно. Вкладки, две панели рядом, архивы как папки, поиск по индексу имён, пакетное переименование, отмена действий и собственный движок копирования — на мелких файлах заметно быстрее проводника.",
+    tags: ["файлы", "проводник", "rust"],
+    url: "https://rustyfiles.com",
+    win: { url: rel("gelenmedya/rustyfiles", "v1.0.5", "rustyfiles-win-Setup.exe"), file: "rustyfiles-win-Setup.exe" },
+    mac: { url: rel("gelenmedya/rustyfiles", "v1.0.5", "rustyfiles-mac.dmg"), file: "rustyfiles-mac.dmg" },
+    shots: ["shots/rustyfiles/win-2.png", "shots/rustyfiles/win-3.png", "shots/rustyfiles/win-1.png"]
   },
   {
     slug: "pineconemc", name: "PineconeMC", hint: "Minecraft-лаунчер", icon: "icons/pineconemc.png", accent: "#7ed957", cat: "games",

@@ -40,7 +40,7 @@ const APPS = [
     about: "Официальный набор мелких улучшений: сетки окон, быстрый запуск, массовое переименование, цветовая пипетка, поиск по файлам и ещё десяток модулей.",
     tags: ["microsoft", "утилиты", "open source"],
     url: `${GH}/microsoft/PowerToys`,
-    win: { url: rel("microsoft/PowerToys", "v0.102.3101", "PowerToysUserSetup-0.102.3101.0-x64.exe"), file: "PowerToysUserSetup-0.102.3101.0-x64.exe" },
+    win: { url: rel("microsoft/PowerToys", "v0.102.3290", "PowerToysUserSetup-0.102.3290.0-x64.exe"), file: "PowerToysUserSetup-0.102.3290.0-x64.exe" },
     mac: null, macAlt: { name: "Raycast", url: "https://www.raycast.com/" },
     shots: ["shots/powertoys/win-1.png", "shots/powertoys/win-2.png", "shots/powertoys/win-3.png"]
   },
@@ -50,8 +50,8 @@ const APPS = [
     about: "Инструмент для AI-агентов: берёт проект на TypeScript, Python, C, Go, Ruby или Java и переписывает его на Rust модуль за модулем. После каждого шага прогоняет записанные кейсы оригинала и останавливается, если поведение разошлось.",
     tags: ["rust", "миграция", "open source"],
     url: `${GH}/erkamyaman/rust-anything`,
-    win: { url: rel("erkamyaman/rust-anything", "v5.0.2", "rust-anything-v5.0.2-x86_64-pc-windows-msvc.zip"), file: "rust-anything-v5.0.2-x86_64-pc-windows-msvc.zip" },
-    mac: { url: rel("erkamyaman/rust-anything", "v5.0.2", "rust-anything-v5.0.2-aarch64-apple-darwin.tar.gz"), file: "rust-anything-v5.0.2-aarch64-apple-darwin.tar.gz" },
+    win: { url: rel("erkamyaman/rust-anything", "v5.1.0", "rust-anything-v5.1.0-x86_64-pc-windows-msvc.zip"), file: "rust-anything-v5.1.0-x86_64-pc-windows-msvc.zip" },
+    mac: { url: rel("erkamyaman/rust-anything", "v5.1.0", "rust-anything-v5.1.0-aarch64-apple-darwin.tar.gz"), file: "rust-anything-v5.1.0-aarch64-apple-darwin.tar.gz" },
     shots: ["shots/rustanything/win-1.png"]
   },
   {
@@ -60,8 +60,8 @@ const APPS = [
     about: "Открытый агент: читает проект, правит файлы, гоняет команды. Работает из консоли, в отдельном приложении и как расширение к редактору, провайдера моделей выбираешь сам.",
     tags: ["ai", "cli", "open source"],
     url: "https://opencode.ai/",
-    win: { url: rel("anomalyco/opencode", "v2.4.2", "opencode-desktop-win-x64.exe"), file: "opencode-desktop-win-x64.exe" },
-    mac: { url: rel("anomalyco/opencode", "v2.4.2", "opencode-desktop-mac-arm64.dmg"), file: "opencode-desktop-mac-arm64.dmg" },
+    win: { url: rel("anomalyco/opencode", "v2.4.3", "opencode-desktop-win-x64.exe"), file: "opencode-desktop-win-x64.exe" },
+    mac: { url: rel("anomalyco/opencode", "v2.4.3", "opencode-desktop-mac-arm64.dmg"), file: "opencode-desktop-mac-arm64.dmg" },
     shots: ["shots/opencode/win-1.png"]
   },
   {
@@ -352,7 +352,7 @@ const APPS = [
     note: "Первый запуск скачивает и готовит Android-образ — это долго и требует ~10 ГБ на диске. Дальше приложения стартуют почти мгновенно.",
     tags: ["android", "apk", "open source"],
     url: `${GH}/RoutineMiku/apkstart`,
-    win: { url: rel("RoutineMiku/apkstart", "v0.6.5", "ApkStart-0.6.5-Setup.exe"), file: "ApkStart-0.6.5-Setup.exe" },
+    win: { url: rel("RoutineMiku/apkstart", "v0.6.6", "ApkStart-0.6.6-Setup.exe"), file: "ApkStart-0.6.6-Setup.exe" },
     mac: null, macAlt: null,
     shots: ["shots/apkstart/win-1.png", "shots/apkstart/win-2.png"]
   },
@@ -373,7 +373,7 @@ const APPS = [
     note: "Windows-версия уже стабильная, а сборка для macOS собрана сообществом, помечена UNOFFICIAL и отстаёт от неё.",
     tags: ["youtube", "rust", "open source"],
     url: `${GH}/Avaneesh-Inamdar/Stream-Tube-Desktop`,
-    win: { url: rel("Avaneesh-Inamdar/Stream-Tube-Desktop", "v1.0.2", "StreamTube-1.0.2-setup.exe"), file: "StreamTube-1.0.2-setup.exe" },
+    win: { url: rel("Avaneesh-Inamdar/Stream-Tube-Desktop", "v1.0.3", "StreamTube-1.0.3-setup.exe"), file: "StreamTube-1.0.3-setup.exe" },
     mac: { url: rel("Avaneesh-Inamdar/Stream-Tube-Desktop", "v0.7.7-alpha", "StreamTube-0.7.7-alpha-macos-arm64-UNOFFICIAL.zip"), file: "StreamTube-0.7.7-alpha-macos-arm64-UNOFFICIAL.zip" },
     shots: ["shots/streamtube/win-1.png", "shots/streamtube/win-2.png"]
   },
@@ -383,8 +383,8 @@ const APPS = [
     about: "Двойной клик по .md — документ открывается как книга: тема, размер шрифта, межстрочный интервал и ширина колонки настраиваются. Режим правки включается вручную, чтобы случайно ничего не задеть.",
     tags: ["markdown", "редактор", "open source"],
     url: "https://markmello.ru",
-    win: { url: rel("dartdavros/MarkMello", "v0.7.0", "MarkMello-setup-win-x64.exe"), file: "MarkMello-setup-win-x64.exe" },
-    mac: { url: rel("dartdavros/MarkMello", "v0.7.0", "MarkMello-macos-arm64.dmg"), file: "MarkMello-macos-arm64.dmg" },
+    win: { url: rel("dartdavros/MarkMello", "v0.8.0", "MarkMello-setup-win-x64.exe"), file: "MarkMello-setup-win-x64.exe" },
+    mac: { url: rel("dartdavros/MarkMello", "v0.8.0", "MarkMello-macos-arm64.dmg"), file: "MarkMello-macos-arm64.dmg" },
     shots: ["shots/markmello/win-1.png"]
   },
   {
@@ -394,8 +394,8 @@ const APPS = [
     note: "На телефон нужен APK из того же релиза (PhoneBox-0.9.29.apk), ссылка на странице релизов.",
     tags: ["android", "панель", "open source"],
     url: `${GH}/ersinkoc/phonebox`,
-    win: { url: rel("ersinkoc/phonebox", "v0.10.0", "PhoneBoxAgent-0.10.0-win-x64.zip"), file: "PhoneBoxAgent-0.10.0-win-x64.zip" },
-    mac: { url: rel("ersinkoc/phonebox", "v0.10.0", "PhoneBoxAgent-0.10.0-osx-arm64.zip"), file: "PhoneBoxAgent-0.10.0-osx-arm64.zip" },
+    win: { url: rel("ersinkoc/phonebox", "v0.10.5", "PhoneBoxAgent-0.10.5-win-x64.zip"), file: "PhoneBoxAgent-0.10.5-win-x64.zip" },
+    mac: { url: rel("ersinkoc/phonebox", "v0.10.5", "PhoneBoxAgent-0.10.5-osx-arm64.zip"), file: "PhoneBoxAgent-0.10.5-osx-arm64.zip" },
     shots: ["shots/phonebox/win-1.png", "shots/phonebox/win-2.png", "shots/phonebox/win-3.png", "shots/phonebox/win-4.png"]
   },
   {
@@ -448,7 +448,7 @@ const APPS = [
     note: "Портативная: exe можно положить в любую свою папку, настройки хранятся рядом в config. Автоматика с G-Sync требует NVIDIA Profile Inspector и прав администратора.",
     tags: ["oled", "монитор", "open source"],
     url: `${GH}/dxrksin/OLED-Engine`,
-    win: { url: rel("dxrksin/OLED-Engine", "v2.1.4", "OLED-Engine.exe"), file: "OLED-Engine.exe" },
+    win: { url: rel("dxrksin/OLED-Engine", "v2.2.0", "OLED-Engine.exe"), file: "OLED-Engine.exe" },
     mac: null, macAlt: null,
     shots: ["shots/oledengine/win-1.png"]
   },
@@ -459,8 +459,8 @@ const APPS = [
     note: "Есть портативная сборка. Расширение для Chrome и Firefox — отдельными архивами на той же странице релиза.",
     tags: ["загрузки", "браузер", "open source"],
     url: "https://prismdl.site",
-    win: { url: rel("FortoGraphy/prism-download-manager", "v1.2.11", "Prism_1.2.11_x64-setup.exe"), file: "Prism_1.2.11_x64-setup.exe" },
-    mac: { url: rel("FortoGraphy/prism-download-manager", "v1.2.11", "Prism_1.2.11_aarch64.dmg"), file: "Prism_1.2.11_aarch64.dmg" },
+    win: { url: rel("FortoGraphy/prism-download-manager", "v1.2.14", "Prism_1.2.14_x64-setup.exe"), file: "Prism_1.2.14_x64-setup.exe" },
+    mac: { url: rel("FortoGraphy/prism-download-manager", "v1.2.14", "Prism_1.2.14_aarch64.dmg"), file: "Prism_1.2.14_aarch64.dmg" },
     shots: ["shots/prism/win-1.png", "shots/prism/win-2.png", "shots/prism/win-3.png"]
   },
   {
@@ -480,8 +480,8 @@ const APPS = [
     about: "Список файлов, значки, превью и контекстное меню считаются в отдельных потоках, поэтому папка на 100 000 файлов или сетевой диск не подвешивают окно. Вкладки, две панели рядом, архивы как папки, поиск по индексу имён, пакетное переименование, отмена действий и собственный движок копирования — на мелких файлах заметно быстрее проводника.",
     tags: ["файлы", "проводник", "rust"],
     url: "https://rustyfiles.com",
-    win: { url: rel("gelenmedya/rustyfiles", "v1.0.5", "rustyfiles-win-Setup.exe"), file: "rustyfiles-win-Setup.exe" },
-    mac: { url: rel("gelenmedya/rustyfiles", "v1.0.5", "rustyfiles-mac.dmg"), file: "rustyfiles-mac.dmg" },
+    win: { url: rel("gelenmedya/rustyfiles", "v1.0.6", "rustyfiles-win-Setup.exe"), file: "rustyfiles-win-Setup.exe" },
+    mac: { url: rel("gelenmedya/rustyfiles", "v1.0.6", "rustyfiles-mac.dmg"), file: "rustyfiles-mac.dmg" },
     shots: ["shots/rustyfiles/win-2.png", "shots/rustyfiles/win-3.png", "shots/rustyfiles/win-1.png"]
   },
   {

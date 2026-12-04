@@ -50,8 +50,8 @@ const APPS = [
     about: "Инструмент для AI-агентов: берёт проект на TypeScript, Python, C, Go, Ruby или Java и переписывает его на Rust модуль за модулем. После каждого шага прогоняет записанные кейсы оригинала и останавливается, если поведение разошлось.",
     tags: ["rust", "миграция", "open source"],
     url: `${GH}/erkamyaman/rust-anything`,
-    win: { url: rel("erkamyaman/rust-anything", "v5.1.0", "rust-anything-v5.1.0-x86_64-pc-windows-msvc.zip"), file: "rust-anything-v5.1.0-x86_64-pc-windows-msvc.zip" },
-    mac: { url: rel("erkamyaman/rust-anything", "v5.1.0", "rust-anything-v5.1.0-aarch64-apple-darwin.tar.gz"), file: "rust-anything-v5.1.0-aarch64-apple-darwin.tar.gz" },
+    win: { url: rel("erkamyaman/rust-anything", "v5.1.1", "rust-anything-v5.1.1-x86_64-pc-windows-msvc.zip"), file: "rust-anything-v5.1.1-x86_64-pc-windows-msvc.zip" },
+    mac: { url: rel("erkamyaman/rust-anything", "v5.1.1", "rust-anything-v5.1.1-aarch64-apple-darwin.tar.gz"), file: "rust-anything-v5.1.1-aarch64-apple-darwin.tar.gz" },
     shots: ["shots/rustanything/win-1.png"]
   },
   {
@@ -60,8 +60,8 @@ const APPS = [
     about: "Открытый агент: читает проект, правит файлы, гоняет команды. Работает из консоли, в отдельном приложении и как расширение к редактору, провайдера моделей выбираешь сам.",
     tags: ["ai", "cli", "open source"],
     url: "https://opencode.ai/",
-    win: { url: rel("anomalyco/opencode", "v2.4.3", "opencode-desktop-win-x64.exe"), file: "opencode-desktop-win-x64.exe" },
-    mac: { url: rel("anomalyco/opencode", "v2.4.3", "opencode-desktop-mac-arm64.dmg"), file: "opencode-desktop-mac-arm64.dmg" },
+    win: { url: rel("anomalyco/opencode", "v2.4.4", "opencode-desktop-win-x64.exe"), file: "opencode-desktop-win-x64.exe" },
+    mac: { url: rel("anomalyco/opencode", "v2.4.4", "opencode-desktop-mac-arm64.dmg"), file: "opencode-desktop-mac-arm64.dmg" },
     shots: ["shots/opencode/win-1.png"]
   },
   {
@@ -110,7 +110,7 @@ const APPS = [
     about: "Набор bat-скриптов и winws с готовыми пресетами обхода DPI. Ставится как служба, не требует сторонних серверов и не меняет системные файлы.",
     tags: ["dpi", "zapret", "сеть"],
     url: `${GH}/Flowseal/zapret-discord-youtube`,
-    win: { url: rel("Flowseal/zapret-discord-youtube", "1.10.4", "zapret-discord-youtube-1.10.4.zip"), file: "zapret-discord-youtube-1.10.4.zip" },
+    win: { url: rel("Flowseal/zapret-discord-youtube", "2.0.0", "zapret-discord-youtube-2.0.0.zip"), file: "zapret-discord-youtube-2.0.0.zip" },
     mac: null, macAlt: { name: "AmneziaVPN", url: "https://amnezia.org/" },
     shots: []
   },
@@ -180,7 +180,7 @@ const APPS = [
     about: "Читает уровень заряда HID-устройств напрямую и показывает его в трее, без родных утилит производителя и лишних служб.",
     tags: ["батарея", "hid", "open source"],
     url: `${GH}/krisgfx9/Wireless-Device-Battery-Monitor`,
-    win: { url: rel("krisgfx9/Wireless-Device-Battery-Monitor", "v1.0.4", "WirelessBattery-Setup-1.0.4.exe"), file: "WirelessBattery-Setup-1.0.4.exe" },
+    win: { url: rel("krisgfx9/Wireless-Device-Battery-Monitor", "v1.1.0", "BatteryHub-Setup-1.1.0.exe"), file: "BatteryHub-Setup-1.1.0.exe" },
     mac: null, macAlt: { name: "AirBattery", url: `${GH}/lihaoyun6/AirBattery` },
     shots: ["shots/wirelessbattery/win-1.png"]
   },
@@ -362,7 +362,7 @@ const APPS = [
     about: "Современный клинер на WinUI 3: удаляет временные файлы, кэши браузеров и логи, понимает формат winapp2.ini от сообщества. Без рекламы, допродаж и «оптимизации реестра», которой не существует.",
     tags: ["очистка", "ccleaner", "open source"],
     url: `${GH}/builtbybel/FluentCleaner`,
-    win: { url: rel("builtbybel/FluentCleaner", "26.12.02", "FluentCleaner-win-x64.zip"), file: "FluentCleaner-win-x64.zip" },
+    win: { url: rel("builtbybel/FluentCleaner", "26.12.04", "FluentCleaner-win-x64.zip"), file: "FluentCleaner-win-x64.zip" },
     mac: null, macAlt: { name: "OnyX", url: "https://titanium-software.fr/en/onyx.html" },
     shots: ["shots/fluentcleaner/win-1.png"]
   },
@@ -373,7 +373,7 @@ const APPS = [
     note: "Windows-версия уже стабильная, а сборка для macOS собрана сообществом, помечена UNOFFICIAL и отстаёт от неё.",
     tags: ["youtube", "rust", "open source"],
     url: `${GH}/Avaneesh-Inamdar/Stream-Tube-Desktop`,
-    win: { url: rel("Avaneesh-Inamdar/Stream-Tube-Desktop", "v1.0.3", "StreamTube-1.0.3-setup.exe"), file: "StreamTube-1.0.3-setup.exe" },
+    win: { url: rel("Avaneesh-Inamdar/Stream-Tube-Desktop", "v1.0.4", "StreamTube-1.0.4-setup.exe"), file: "StreamTube-1.0.4-setup.exe" },
     mac: { url: rel("Avaneesh-Inamdar/Stream-Tube-Desktop", "v0.7.7-alpha", "StreamTube-0.7.7-alpha-macos-arm64-UNOFFICIAL.zip"), file: "StreamTube-0.7.7-alpha-macos-arm64-UNOFFICIAL.zip" },
     shots: ["shots/streamtube/win-1.png", "shots/streamtube/win-2.png"]
   },
@@ -394,8 +394,8 @@ const APPS = [
     note: "На телефон нужен APK из того же релиза (PhoneBox-0.9.29.apk), ссылка на странице релизов.",
     tags: ["android", "панель", "open source"],
     url: `${GH}/ersinkoc/phonebox`,
-    win: { url: rel("ersinkoc/phonebox", "v0.10.5", "PhoneBoxAgent-0.10.5-win-x64.zip"), file: "PhoneBoxAgent-0.10.5-win-x64.zip" },
-    mac: { url: rel("ersinkoc/phonebox", "v0.10.5", "PhoneBoxAgent-0.10.5-osx-arm64.zip"), file: "PhoneBoxAgent-0.10.5-osx-arm64.zip" },
+    win: { url: rel("ersinkoc/phonebox", "v0.10.11", "PhoneBoxAgent-0.10.11-win-x64.zip"), file: "PhoneBoxAgent-0.10.11-win-x64.zip" },
+    mac: { url: rel("ersinkoc/phonebox", "v0.10.11", "PhoneBoxAgent-0.10.11-osx-arm64.zip"), file: "PhoneBoxAgent-0.10.11-osx-arm64.zip" },
     shots: ["shots/phonebox/win-1.png", "shots/phonebox/win-2.png", "shots/phonebox/win-3.png", "shots/phonebox/win-4.png"]
   },
   {
@@ -415,7 +415,7 @@ const APPS = [
     note: "Проект экспериментальный, .exe не подписан: SmartScreen покажет предупреждение — «Подробнее» → «Выполнить всё равно». Мгновенно отключается по Ctrl+Alt+F. Нужны Windows 10 2004+/11 и видеокарта с DirectX 11.",
     tags: ["oled", "текст", "open source"],
     url: `${GH}/oguz463/OLEDTextFix`,
-    win: { url: rel("oguz463/OLEDTextFix", "v1.2.4", "OLEDTextFix.exe"), file: "OLEDTextFix.exe" },
+    win: { url: rel("oguz463/OLEDTextFix", "v1.2.7", "OLEDTextFix.exe"), file: "OLEDTextFix.exe" },
     mac: null, macAlt: null,
     shots: []
   },
@@ -448,7 +448,7 @@ const APPS = [
     note: "Портативная: exe можно положить в любую свою папку, настройки хранятся рядом в config. Автоматика с G-Sync требует NVIDIA Profile Inspector и прав администратора.",
     tags: ["oled", "монитор", "open source"],
     url: `${GH}/dxrksin/OLED-Engine`,
-    win: { url: rel("dxrksin/OLED-Engine", "v2.2.0", "OLED-Engine.exe"), file: "OLED-Engine.exe" },
+    win: { url: rel("dxrksin/OLED-Engine", "v2.3.1", "OLED-Engine.exe"), file: "OLED-Engine.exe" },
     mac: null, macAlt: null,
     shots: ["shots/oledengine/win-1.png"]
   },
@@ -459,8 +459,8 @@ const APPS = [
     note: "Есть портативная сборка. Расширение для Chrome и Firefox — отдельными архивами на той же странице релиза.",
     tags: ["загрузки", "браузер", "open source"],
     url: "https://prismdl.site",
-    win: { url: rel("FortoGraphy/prism-download-manager", "v1.2.14", "Prism_1.2.14_x64-setup.exe"), file: "Prism_1.2.14_x64-setup.exe" },
-    mac: { url: rel("FortoGraphy/prism-download-manager", "v1.2.14", "Prism_1.2.14_aarch64.dmg"), file: "Prism_1.2.14_aarch64.dmg" },
+    win: { url: rel("FortoGraphy/prism-download-manager", "v1.3.0", "Prism_1.3.0_x64-setup.exe"), file: "Prism_1.3.0_x64-setup.exe" },
+    mac: { url: rel("FortoGraphy/prism-download-manager", "v1.3.0", "Prism_1.3.0_aarch64.dmg"), file: "Prism_1.3.0_aarch64.dmg" },
     shots: ["shots/prism/win-1.png", "shots/prism/win-2.png", "shots/prism/win-3.png"]
   },
   {
@@ -470,8 +470,8 @@ const APPS = [
     note: "При первом запуске попросит установить корневой сертификат — без него не видно HTTPS. Сертификат создаётся на твоём компьютере и никуда не отправляется.",
     tags: ["реклама", "приватность", "open source"],
     url: "https://irbis.sh/zen/",
-    win: { url: rel("irbis-sh/zen-desktop", "v0.31.1", "Zen-amd64-installer.exe"), file: "Zen-amd64-installer.exe" },
-    mac: { url: rel("irbis-sh/zen-desktop", "v0.31.1", "Zen-arm64.dmg"), file: "Zen-arm64.dmg" },
+    win: { url: rel("irbis-sh/zen-desktop", "v0.31.2", "Zen-amd64-installer.exe"), file: "Zen-amd64-installer.exe" },
+    mac: { url: rel("irbis-sh/zen-desktop", "v0.31.2", "Zen-arm64.dmg"), file: "Zen-arm64.dmg" },
     shots: ["shots/zen/win-1.png", "shots/zen/win-2.png"]
   },
   {
@@ -480,8 +480,8 @@ const APPS = [
     about: "Список файлов, значки, превью и контекстное меню считаются в отдельных потоках, поэтому папка на 100 000 файлов или сетевой диск не подвешивают окно. Вкладки, две панели рядом, архивы как папки, поиск по индексу имён, пакетное переименование, отмена действий и собственный движок копирования — на мелких файлах заметно быстрее проводника.",
     tags: ["файлы", "проводник", "rust"],
     url: "https://rustyfiles.com",
-    win: { url: rel("gelenmedya/rustyfiles", "v1.0.6", "rustyfiles-win-Setup.exe"), file: "rustyfiles-win-Setup.exe" },
-    mac: { url: rel("gelenmedya/rustyfiles", "v1.0.6", "rustyfiles-mac.dmg"), file: "rustyfiles-mac.dmg" },
+    win: { url: rel("gelenmedya/rustyfiles", "v1.1.0", "rustyfiles-win-Setup.exe"), file: "rustyfiles-win-Setup.exe" },
+    mac: { url: rel("gelenmedya/rustyfiles", "v1.1.0", "rustyfiles-mac.dmg"), file: "rustyfiles-mac.dmg" },
     shots: ["shots/rustyfiles/win-2.png", "shots/rustyfiles/win-3.png", "shots/rustyfiles/win-1.png"]
   },
   {

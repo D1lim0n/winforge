@@ -50,8 +50,8 @@ const APPS = [
     about: "Инструмент для AI-агентов: берёт проект на TypeScript, Python, C, Go, Ruby или Java и переписывает его на Rust модуль за модулем. После каждого шага прогоняет записанные кейсы оригинала и останавливается, если поведение разошлось.",
     tags: ["rust", "миграция", "open source"],
     url: `${GH}/erkamyaman/rust-anything`,
-    win: { url: rel("erkamyaman/rust-anything", "v5.3.1", "rust-anything-v5.3.1-x86_64-pc-windows-msvc.zip"), file: "rust-anything-v5.3.1-x86_64-pc-windows-msvc.zip" },
-    mac: { url: rel("erkamyaman/rust-anything", "v5.3.1", "rust-anything-v5.3.1-aarch64-apple-darwin.tar.gz"), file: "rust-anything-v5.3.1-aarch64-apple-darwin.tar.gz" },
+    win: { url: rel("erkamyaman/rust-anything", "v6.1.0", "rust-anything-v6.1.0-x86_64-pc-windows-msvc.zip"), file: "rust-anything-v6.1.0-x86_64-pc-windows-msvc.zip" },
+    mac: { url: rel("erkamyaman/rust-anything", "v6.1.0", "rust-anything-v6.1.0-aarch64-apple-darwin.tar.gz"), file: "rust-anything-v6.1.0-aarch64-apple-darwin.tar.gz" },
     shots: ["shots/rustanything/win-1.png"]
   },
   {
@@ -352,7 +352,7 @@ const APPS = [
     note: "Первый запуск скачивает и готовит Android-образ — это долго и требует ~10 ГБ на диске. Дальше приложения стартуют почти мгновенно.",
     tags: ["android", "apk", "open source"],
     url: `${GH}/RoutineMiku/apkstart`,
-    win: { url: rel("RoutineMiku/apkstart", "v0.6.6", "ApkStart-0.6.6-Setup.exe"), file: "ApkStart-0.6.6-Setup.exe" },
+    win: { url: rel("RoutineMiku/apkstart", "v0.6.7", "ApkStart-0.6.7-Setup.exe"), file: "ApkStart-0.6.7-Setup.exe" },
     mac: null, macAlt: null,
     shots: ["shots/apkstart/win-1.png", "shots/apkstart/win-2.png"]
   },
@@ -373,7 +373,7 @@ const APPS = [
     note: "Windows-версия уже стабильная, а сборка для macOS собрана сообществом, помечена UNOFFICIAL и отстаёт от неё.",
     tags: ["youtube", "rust", "open source"],
     url: `${GH}/Avaneesh-Inamdar/Stream-Tube-Desktop`,
-    win: { url: rel("Avaneesh-Inamdar/Stream-Tube-Desktop", "v1.0.6", "StreamTube-1.0.6-setup.exe"), file: "StreamTube-1.0.6-setup.exe" },
+    win: { url: rel("Avaneesh-Inamdar/Stream-Tube-Desktop", "v1.0.7", "StreamTube-1.0.7-setup.exe"), file: "StreamTube-1.0.7-setup.exe" },
     mac: { url: rel("Avaneesh-Inamdar/Stream-Tube-Desktop", "v0.7.7-alpha", "StreamTube-0.7.7-alpha-macos-arm64-UNOFFICIAL.zip"), file: "StreamTube-0.7.7-alpha-macos-arm64-UNOFFICIAL.zip" },
     shots: ["shots/streamtube/win-1.png", "shots/streamtube/win-2.png"]
   },
@@ -394,8 +394,8 @@ const APPS = [
     note: "На телефон нужен APK из того же релиза (PhoneBox-0.9.29.apk), ссылка на странице релизов.",
     tags: ["android", "панель", "open source"],
     url: `${GH}/ersinkoc/phonebox`,
-    win: { url: rel("ersinkoc/phonebox", "v0.11.2", "PhoneBoxAgent-0.11.2-win-x64.zip"), file: "PhoneBoxAgent-0.11.2-win-x64.zip" },
-    mac: { url: rel("ersinkoc/phonebox", "v0.11.2", "PhoneBoxAgent-0.11.2-osx-arm64.zip"), file: "PhoneBoxAgent-0.11.2-osx-arm64.zip" },
+    win: { url: rel("ersinkoc/phonebox", "v0.11.6", "PhoneBoxAgent-0.11.6-win-x64.zip"), file: "PhoneBoxAgent-0.11.6-win-x64.zip" },
+    mac: { url: rel("ersinkoc/phonebox", "v0.11.6", "PhoneBoxAgent-0.11.6-osx-arm64.zip"), file: "PhoneBoxAgent-0.11.6-osx-arm64.zip" },
     shots: ["shots/phonebox/win-1.png", "shots/phonebox/win-2.png", "shots/phonebox/win-3.png", "shots/phonebox/win-4.png"]
   },
   {
@@ -459,8 +459,8 @@ const APPS = [
     note: "Есть портативная сборка. Расширение для Chrome и Firefox — отдельными архивами на той же странице релиза.",
     tags: ["загрузки", "браузер", "open source"],
     url: "https://prismdl.site",
-    win: { url: rel("FortoGraphy/prism-download-manager", "v1.3.3", "Prism_1.3.3_x64-setup.exe"), file: "Prism_1.3.3_x64-setup.exe" },
-    mac: { url: rel("FortoGraphy/prism-download-manager", "v1.3.3", "Prism_1.3.3_aarch64.dmg"), file: "Prism_1.3.3_aarch64.dmg" },
+    win: { url: rel("FortoGraphy/prism-download-manager", "v1.3.4", "Prism_1.3.4_x64-setup.exe"), file: "Prism_1.3.4_x64-setup.exe" },
+    mac: { url: rel("FortoGraphy/prism-download-manager", "v1.3.4", "Prism_1.3.4_aarch64.dmg"), file: "Prism_1.3.4_aarch64.dmg" },
     shots: ["shots/prism/win-1.png", "shots/prism/win-2.png", "shots/prism/win-3.png"]
   },
   {
@@ -480,8 +480,8 @@ const APPS = [
     about: "Список файлов, значки, превью и контекстное меню считаются в отдельных потоках, поэтому папка на 100 000 файлов или сетевой диск не подвешивают окно. Вкладки, две панели рядом, архивы как папки, поиск по индексу имён, пакетное переименование, отмена действий и собственный движок копирования — на мелких файлах заметно быстрее проводника.",
     tags: ["файлы", "проводник", "rust"],
     url: "https://rustyfiles.com",
-    win: { url: rel("gelenmedya/rustyfiles", "v1.2.1", "rustyfiles-win-Setup.exe"), file: "rustyfiles-win-Setup.exe" },
-    mac: { url: rel("gelenmedya/rustyfiles", "v1.2.1", "rustyfiles-mac.dmg"), file: "rustyfiles-mac.dmg" },
+    win: { url: rel("gelenmedya/rustyfiles", "v1.2.2", "rustyfiles-win-Setup.exe"), file: "rustyfiles-win-Setup.exe" },
+    mac: { url: rel("gelenmedya/rustyfiles", "v1.2.2", "rustyfiles-mac.dmg"), file: "rustyfiles-mac.dmg" },
     shots: ["shots/rustyfiles/win-2.png", "shots/rustyfiles/win-3.png", "shots/rustyfiles/win-1.png"]
   },
   {

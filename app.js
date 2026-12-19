@@ -20,7 +20,7 @@ const APPS = [
     about: "Слой поверх обоев: погода, музыка, загрузка CPU, часы — всё описывается текстовыми скинами, которые можно править или скачать у сообщества.",
     tags: ["виджеты", "скины", "desktop"],
     url: "https://www.rainmeter.net/",
-    win: { url: rel("rainmeter/rainmeter", "v4.5.28.3936", "Rainmeter-4.5.28.exe"), file: "Rainmeter-4.5.28.exe" },
+    win: { url: rel("rainmeter/rainmeter", "v5.0.0.5385", "Rainmeter-5.0.exe"), file: "Rainmeter-5.0.exe" },
     mac: null, macAlt: { name: "Übersicht", url: "https://tracesof.net/uebersicht/" },
     shots: ["shots/rainmeter/win-1.png", "shots/rainmeter/win-2.png", "shots/rainmeter/win-3.png"]
   },
@@ -50,8 +50,8 @@ const APPS = [
     about: "Инструмент для AI-агентов: берёт проект на TypeScript, Python, C, Go, Ruby или Java и переписывает его на Rust модуль за модулем. После каждого шага прогоняет записанные кейсы оригинала и останавливается, если поведение разошлось.",
     tags: ["rust", "миграция", "open source"],
     url: `${GH}/erkamyaman/rust-anything`,
-    win: { url: rel("erkamyaman/rust-anything", "v6.1.0", "rust-anything-v6.1.0-x86_64-pc-windows-msvc.zip"), file: "rust-anything-v6.1.0-x86_64-pc-windows-msvc.zip" },
-    mac: { url: rel("erkamyaman/rust-anything", "v6.1.0", "rust-anything-v6.1.0-aarch64-apple-darwin.tar.gz"), file: "rust-anything-v6.1.0-aarch64-apple-darwin.tar.gz" },
+    win: { url: rel("erkamyaman/rust-anything", "v6.3.0", "rust-anything-v6.3.0-x86_64-pc-windows-msvc.zip"), file: "rust-anything-v6.3.0-x86_64-pc-windows-msvc.zip" },
+    mac: { url: rel("erkamyaman/rust-anything", "v6.3.0", "rust-anything-v6.3.0-aarch64-apple-darwin.tar.gz"), file: "rust-anything-v6.3.0-aarch64-apple-darwin.tar.gz" },
     shots: ["shots/rustanything/win-1.png"]
   },
   {
@@ -60,8 +60,8 @@ const APPS = [
     about: "Открытый агент: читает проект, правит файлы, гоняет команды. Работает из консоли, в отдельном приложении и как расширение к редактору, провайдера моделей выбираешь сам.",
     tags: ["ai", "cli", "open source"],
     url: "https://opencode.ai/",
-    win: { url: rel("anomalyco/opencode", "v2.5.1", "opencode-desktop-win-x64.exe"), file: "opencode-desktop-win-x64.exe" },
-    mac: { url: rel("anomalyco/opencode", "v2.5.1", "opencode-desktop-mac-arm64.dmg"), file: "opencode-desktop-mac-arm64.dmg" },
+    win: { url: rel("anomalyco/opencode", "v2.6.4", "opencode-desktop-win-x64.exe"), file: "opencode-desktop-win-x64.exe" },
+    mac: { url: rel("anomalyco/opencode", "v2.6.4", "opencode-desktop-mac-arm64.dmg"), file: "opencode-desktop-mac-arm64.dmg" },
     shots: ["shots/opencode/win-1.png"]
   },
   {
@@ -362,7 +362,7 @@ const APPS = [
     about: "Современный клинер на WinUI 3: удаляет временные файлы, кэши браузеров и логи, понимает формат winapp2.ini от сообщества. Без рекламы, допродаж и «оптимизации реестра», которой не существует.",
     tags: ["очистка", "ccleaner", "open source"],
     url: `${GH}/builtbybel/FluentCleaner`,
-    win: { url: rel("builtbybel/FluentCleaner", "26.12.20", "FluentCleaner-win-x64.zip"), file: "FluentCleaner-win-x64.zip" },
+    win: { url: rel("builtbybel/FluentCleaner", "26.12.25", "FluentCleaner-win-x64.zip"), file: "FluentCleaner-win-x64.zip" },
     mac: null, macAlt: { name: "OnyX", url: "https://titanium-software.fr/en/onyx.html" },
     shots: ["shots/fluentcleaner/win-1.png"]
   },
@@ -394,8 +394,8 @@ const APPS = [
     note: "На телефон нужен APK из того же релиза (PhoneBox-0.9.29.apk), ссылка на странице релизов.",
     tags: ["android", "панель", "open source"],
     url: `${GH}/ersinkoc/phonebox`,
-    win: { url: rel("ersinkoc/phonebox", "v0.11.6", "PhoneBoxAgent-0.11.6-win-x64.zip"), file: "PhoneBoxAgent-0.11.6-win-x64.zip" },
-    mac: { url: rel("ersinkoc/phonebox", "v0.11.6", "PhoneBoxAgent-0.11.6-osx-arm64.zip"), file: "PhoneBoxAgent-0.11.6-osx-arm64.zip" },
+    win: { url: rel("ersinkoc/phonebox", "v0.11.7", "PhoneBoxAgent-0.11.7-win-x64.zip"), file: "PhoneBoxAgent-0.11.7-win-x64.zip" },
+    mac: { url: rel("ersinkoc/phonebox", "v0.11.7", "PhoneBoxAgent-0.11.7-osx-arm64.zip"), file: "PhoneBoxAgent-0.11.7-osx-arm64.zip" },
     shots: ["shots/phonebox/win-1.png", "shots/phonebox/win-2.png", "shots/phonebox/win-3.png", "shots/phonebox/win-4.png"]
   },
   {
@@ -448,7 +448,7 @@ const APPS = [
     note: "Портативная: exe можно положить в любую свою папку, настройки хранятся рядом в config. Автоматика с G-Sync требует NVIDIA Profile Inspector и прав администратора.",
     tags: ["oled", "монитор", "open source"],
     url: `${GH}/dxrksin/OLED-Engine`,
-    win: { url: rel("dxrksin/OLED-Engine", "v2.4.0", "OLED-Engine.exe"), file: "OLED-Engine.exe" },
+    win: { url: rel("dxrksin/OLED-Engine", "v2.4.2", "OLED-Engine.exe"), file: "OLED-Engine.exe" },
     mac: null, macAlt: null,
     shots: ["shots/oledengine/win-1.png"]
   },
@@ -459,8 +459,8 @@ const APPS = [
     note: "Есть портативная сборка. Расширение для Chrome и Firefox — отдельными архивами на той же странице релиза.",
     tags: ["загрузки", "браузер", "open source"],
     url: "https://prismdl.site",
-    win: { url: rel("FortoGraphy/prism-download-manager", "v1.3.4", "Prism_1.3.4_x64-setup.exe"), file: "Prism_1.3.4_x64-setup.exe" },
-    mac: { url: rel("FortoGraphy/prism-download-manager", "v1.3.4", "Prism_1.3.4_aarch64.dmg"), file: "Prism_1.3.4_aarch64.dmg" },
+    win: { url: rel("FortoGraphy/prism-download-manager", "v1.4.1", "Prism_1.4.1_x64-setup.exe"), file: "Prism_1.4.1_x64-setup.exe" },
+    mac: { url: rel("FortoGraphy/prism-download-manager", "v1.4.1", "Prism_1.4.1_aarch64.dmg"), file: "Prism_1.4.1_aarch64.dmg" },
     shots: ["shots/prism/win-1.png", "shots/prism/win-2.png", "shots/prism/win-3.png"]
   },
   {
@@ -480,8 +480,8 @@ const APPS = [
     about: "Список файлов, значки, превью и контекстное меню считаются в отдельных потоках, поэтому папка на 100 000 файлов или сетевой диск не подвешивают окно. Вкладки, две панели рядом, архивы как папки, поиск по индексу имён, пакетное переименование, отмена действий и собственный движок копирования — на мелких файлах заметно быстрее проводника.",
     tags: ["файлы", "проводник", "rust"],
     url: "https://rustyfiles.com",
-    win: { url: rel("gelenmedya/rustyfiles", "v1.2.2", "rustyfiles-win-Setup.exe"), file: "rustyfiles-win-Setup.exe" },
-    mac: { url: rel("gelenmedya/rustyfiles", "v1.2.2", "rustyfiles-mac.dmg"), file: "rustyfiles-mac.dmg" },
+    win: { url: rel("gelenmedya/rustyfiles", "v1.3.1", "rustyfiles-win-Setup.exe"), file: "rustyfiles-win-Setup.exe" },
+    mac: { url: rel("gelenmedya/rustyfiles", "v1.3.1", "rustyfiles-mac.dmg"), file: "rustyfiles-mac.dmg" },
     shots: ["shots/rustyfiles/win-2.png", "shots/rustyfiles/win-3.png", "shots/rustyfiles/win-1.png"]
   },
   {
@@ -490,8 +490,8 @@ const APPS = [
     about: "Форк Prism Launcher: профили с разными версиями и сборками модов, поддержка Ely.by и офлайн-аккаунтов, тонкая настройка памяти и Java.",
     tags: ["minecraft", "моды", "open source"],
     url: `${GH}/ElyPrismLauncher/Launcher`,
-    win: { url: rel("ElyPrismLauncher/Launcher", "11.1.2", "PineconeMC-Windows-MSVC-Setup-11.1.2.exe"), file: "PineconeMC-Windows-MSVC-Setup-11.1.2.exe" },
-    mac: { url: rel("ElyPrismLauncher/Launcher", "11.1.2", "PineconeMC-macOS-11.1.2.dmg"), file: "PineconeMC-macOS-11.1.2.dmg" },
+    win: { url: rel("ElyPrismLauncher/Launcher", "12.0.0", "PineconeMC-Windows-MSVC-Setup-12.0.0.exe"), file: "PineconeMC-Windows-MSVC-Setup-12.0.0.exe" },
+    mac: { url: rel("ElyPrismLauncher/Launcher", "12.0.0", "PineconeMC-macOS-12.0.0.dmg"), file: "PineconeMC-macOS-12.0.0.dmg" },
     shots: []
   },
   {

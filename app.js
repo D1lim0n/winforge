@@ -20,7 +20,7 @@ const APPS = [
     about: "Слой поверх обоев: погода, музыка, загрузка CPU, часы — всё описывается текстовыми скинами, которые можно править или скачать у сообщества.",
     tags: ["виджеты", "скины", "desktop"],
     url: "https://www.rainmeter.net/",
-    win: { url: rel("rainmeter/rainmeter", "v5.0.0.5385", "Rainmeter-5.0.exe"), file: "Rainmeter-5.0.exe" },
+    win: { url: rel("rainmeter/rainmeter", "v5.0.1.5402", "Rainmeter-5.0.1.exe"), file: "Rainmeter-5.0.1.exe" },
     mac: null, macAlt: { name: "Übersicht", url: "https://tracesof.net/uebersicht/" },
     shots: ["shots/rainmeter/win-1.png", "shots/rainmeter/win-2.png", "shots/rainmeter/win-3.png"]
   },
@@ -40,7 +40,7 @@ const APPS = [
     about: "Официальный набор мелких улучшений: сетки окон, быстрый запуск, массовое переименование, цветовая пипетка, поиск по файлам и ещё десяток модулей.",
     tags: ["microsoft", "утилиты", "open source"],
     url: `${GH}/microsoft/PowerToys`,
-    win: { url: rel("microsoft/PowerToys", "v0.102.3290", "PowerToysUserSetup-0.102.3290.0-x64.exe"), file: "PowerToysUserSetup-0.102.3290.0-x64.exe" },
+    win: { url: rel("microsoft/PowerToys", "v0.103.3551", "PowerToysUserSetup-0.103.3551.0-x64.exe"), file: "PowerToysUserSetup-0.103.3551.0-x64.exe" },
     mac: null, macAlt: { name: "Raycast", url: "https://www.raycast.com/" },
     shots: ["shots/powertoys/win-1.png", "shots/powertoys/win-2.png", "shots/powertoys/win-3.png"]
   },
@@ -60,8 +60,8 @@ const APPS = [
     about: "Открытый агент: читает проект, правит файлы, гоняет команды. Работает из консоли, в отдельном приложении и как расширение к редактору, провайдера моделей выбираешь сам.",
     tags: ["ai", "cli", "open source"],
     url: "https://opencode.ai/",
-    win: { url: rel("anomalyco/opencode", "v2.6.4", "opencode-desktop-win-x64.exe"), file: "opencode-desktop-win-x64.exe" },
-    mac: { url: rel("anomalyco/opencode", "v2.6.4", "opencode-desktop-mac-arm64.dmg"), file: "opencode-desktop-mac-arm64.dmg" },
+    win: { url: rel("anomalyco/opencode", "v2.6.7", "opencode-desktop-win-x64.exe"), file: "opencode-desktop-win-x64.exe" },
+    mac: { url: rel("anomalyco/opencode", "v2.6.7", "opencode-desktop-mac-arm64.dmg"), file: "opencode-desktop-mac-arm64.dmg" },
     shots: ["shots/opencode/win-1.png"]
   },
   {
@@ -190,8 +190,8 @@ const APPS = [
     about: "Нативный клиент Telegram на Rust без браузерного движка: стартует мгновенно, держит 10–30 МБ памяти и не грузит процессор в простое.",
     tags: ["telegram", "rust", "лёгкий"],
     url: `${GH}/Timon2306/oxigram`,
-    win: { url: rel("Timon2306/oxigram", "v0.4.3", "oxigram-windows-x64-oxigram-native_0.4.3_x64-setup.exe"), file: "oxigram-windows-x64-oxigram-native_0.4.3_x64-setup.exe" },
-    mac: { url: rel("Timon2306/oxigram", "v0.4.3", "oxigram-macos-apple-silicon-Oxigram_0.4.3_aarch64.dmg"), file: "oxigram-macos-apple-silicon-Oxigram_0.4.3_aarch64.dmg" },
+    win: { url: rel("Timon2306/oxigram", "v0.4.6", "oxigram-windows-x64-oxigram-native_0.4.6_x64-setup.exe"), file: "oxigram-windows-x64-oxigram-native_0.4.6_x64-setup.exe" },
+    mac: { url: rel("Timon2306/oxigram", "v0.4.6", "oxigram-macos-apple-silicon-Oxigram_0.4.6_aarch64.dmg"), file: "oxigram-macos-apple-silicon-Oxigram_0.4.6_aarch64.dmg" },
     shots: ["shots/oxigram/win-1.webp", "shots/oxigram/win-2.webp", "shots/oxigram/win-3.webp"]
   },
   {
@@ -210,7 +210,7 @@ const APPS = [
     about: "Открытая утилита: убирает встроенные приложения и телеметрию, переключает службы и оформление, ставит и удаляет программы из Store и winget. Пресеты настроек можно сохранить и применить на другой машине.",
     tags: ["debloat", "твики", "open source"],
     url: "https://winhance.net/",
-    win: { url: rel("memstechtips/Winhance", "v26.12.09", "Winhance.Installer.exe"), file: "Winhance.Installer.exe" },
+    win: { url: rel("memstechtips/Winhance", "v26.12.20", "Winhance.Installer.exe"), file: "Winhance.Installer.exe" },
     mac: null, macAlt: { name: "OnyX", url: "https://titanium-software.fr/en/onyx.html" },
     shots: []
   },
@@ -362,7 +362,7 @@ const APPS = [
     about: "Современный клинер на WinUI 3: удаляет временные файлы, кэши браузеров и логи, понимает формат winapp2.ini от сообщества. Без рекламы, допродаж и «оптимизации реестра», которой не существует.",
     tags: ["очистка", "ccleaner", "open source"],
     url: `${GH}/builtbybel/FluentCleaner`,
-    win: { url: rel("builtbybel/FluentCleaner", "26.12.25", "FluentCleaner-win-x64.zip"), file: "FluentCleaner-win-x64.zip" },
+    win: { url: rel("builtbybel/FluentCleaner", "26.12.26", "FluentCleaner-win-x64.zip"), file: "FluentCleaner-win-x64.zip" },
     mac: null, macAlt: { name: "OnyX", url: "https://titanium-software.fr/en/onyx.html" },
     shots: ["shots/fluentcleaner/win-1.png"]
   },
@@ -394,8 +394,8 @@ const APPS = [
     note: "На телефон нужен APK из того же релиза (PhoneBox-0.9.29.apk), ссылка на странице релизов.",
     tags: ["android", "панель", "open source"],
     url: `${GH}/ersinkoc/phonebox`,
-    win: { url: rel("ersinkoc/phonebox", "v0.11.7", "PhoneBoxAgent-0.11.7-win-x64.zip"), file: "PhoneBoxAgent-0.11.7-win-x64.zip" },
-    mac: { url: rel("ersinkoc/phonebox", "v0.11.7", "PhoneBoxAgent-0.11.7-osx-arm64.zip"), file: "PhoneBoxAgent-0.11.7-osx-arm64.zip" },
+    win: { url: rel("ersinkoc/phonebox", "v0.12.0", "PhoneBoxAgent-0.12.0-win-x64.zip"), file: "PhoneBoxAgent-0.12.0-win-x64.zip" },
+    mac: { url: rel("ersinkoc/phonebox", "v0.12.0", "PhoneBoxAgent-0.12.0-osx-arm64.zip"), file: "PhoneBoxAgent-0.12.0-osx-arm64.zip" },
     shots: ["shots/phonebox/win-1.png", "shots/phonebox/win-2.png", "shots/phonebox/win-3.png", "shots/phonebox/win-4.png"]
   },
   {
@@ -448,7 +448,7 @@ const APPS = [
     note: "Портативная: exe можно положить в любую свою папку, настройки хранятся рядом в config. Автоматика с G-Sync требует NVIDIA Profile Inspector и прав администратора.",
     tags: ["oled", "монитор", "open source"],
     url: `${GH}/dxrksin/OLED-Engine`,
-    win: { url: rel("dxrksin/OLED-Engine", "v2.4.2", "OLED-Engine.exe"), file: "OLED-Engine.exe" },
+    win: { url: rel("dxrksin/OLED-Engine", "v2.5.0", "OLED-Engine.exe"), file: "OLED-Engine.exe" },
     mac: null, macAlt: null,
     shots: ["shots/oledengine/win-1.png"]
   },
@@ -459,8 +459,8 @@ const APPS = [
     note: "Есть портативная сборка. Расширение для Chrome и Firefox — отдельными архивами на той же странице релиза.",
     tags: ["загрузки", "браузер", "open source"],
     url: "https://prismdl.site",
-    win: { url: rel("FortoGraphy/prism-download-manager", "v1.4.1", "Prism_1.4.1_x64-setup.exe"), file: "Prism_1.4.1_x64-setup.exe" },
-    mac: { url: rel("FortoGraphy/prism-download-manager", "v1.4.1", "Prism_1.4.1_aarch64.dmg"), file: "Prism_1.4.1_aarch64.dmg" },
+    win: { url: rel("FortoGraphy/prism-download-manager", "v1.4.2", "Prism_1.4.2_x64-setup.exe"), file: "Prism_1.4.2_x64-setup.exe" },
+    mac: { url: rel("FortoGraphy/prism-download-manager", "v1.4.2", "Prism_1.4.2_aarch64.dmg"), file: "Prism_1.4.2_aarch64.dmg" },
     shots: ["shots/prism/win-1.png", "shots/prism/win-2.png", "shots/prism/win-3.png"]
   },
   {
@@ -480,8 +480,8 @@ const APPS = [
     about: "Список файлов, значки, превью и контекстное меню считаются в отдельных потоках, поэтому папка на 100 000 файлов или сетевой диск не подвешивают окно. Вкладки, две панели рядом, архивы как папки, поиск по индексу имён, пакетное переименование, отмена действий и собственный движок копирования — на мелких файлах заметно быстрее проводника.",
     tags: ["файлы", "проводник", "rust"],
     url: "https://rustyfiles.com",
-    win: { url: rel("gelenmedya/rustyfiles", "v1.3.1", "rustyfiles-win-Setup.exe"), file: "rustyfiles-win-Setup.exe" },
-    mac: { url: rel("gelenmedya/rustyfiles", "v1.3.1", "rustyfiles-mac.dmg"), file: "rustyfiles-mac.dmg" },
+    win: { url: rel("gelenmedya/rustyfiles", "v1.3.3", "rustyfiles-win-Setup.exe"), file: "rustyfiles-win-Setup.exe" },
+    mac: { url: rel("gelenmedya/rustyfiles", "v1.3.3", "rustyfiles-mac.dmg"), file: "rustyfiles-mac.dmg" },
     shots: ["shots/rustyfiles/win-2.png", "shots/rustyfiles/win-3.png", "shots/rustyfiles/win-1.png"]
   },
   {

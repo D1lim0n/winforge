@@ -50,8 +50,8 @@ const APPS = [
     about: "Инструмент для AI-агентов: берёт проект на TypeScript, Python, C, Go, Ruby или Java и переписывает его на Rust модуль за модулем. После каждого шага прогоняет записанные кейсы оригинала и останавливается, если поведение разошлось.",
     tags: ["rust", "миграция", "open source"],
     url: `${GH}/erkamyaman/rust-anything`,
-    win: { url: rel("erkamyaman/rust-anything", "v6.4.0", "rust-anything-v6.4.0-x86_64-pc-windows-msvc.zip"), file: "rust-anything-v6.4.0-x86_64-pc-windows-msvc.zip" },
-    mac: { url: rel("erkamyaman/rust-anything", "v6.4.0", "rust-anything-v6.4.0-aarch64-apple-darwin.tar.gz"), file: "rust-anything-v6.4.0-aarch64-apple-darwin.tar.gz" },
+    win: { url: rel("erkamyaman/rust-anything", "v6.4.1", "rust-anything-v6.4.1-x86_64-pc-windows-msvc.zip"), file: "rust-anything-v6.4.1-x86_64-pc-windows-msvc.zip" },
+    mac: { url: rel("erkamyaman/rust-anything", "v6.4.1", "rust-anything-v6.4.1-aarch64-apple-darwin.tar.gz"), file: "rust-anything-v6.4.1-aarch64-apple-darwin.tar.gz" },
     shots: ["shots/rustanything/win-1.png"]
   },
   {
@@ -190,8 +190,8 @@ const APPS = [
     about: "Нативный клиент Telegram на Rust без браузерного движка: стартует мгновенно, держит 10–30 МБ памяти и не грузит процессор в простое.",
     tags: ["telegram", "rust", "лёгкий"],
     url: `${GH}/Timon2306/oxigram`,
-    win: { url: rel("Timon2306/oxigram", "v0.4.8", "oxigram-windows-x64-oxigram-native_0.4.8_x64-setup.exe"), file: "oxigram-windows-x64-oxigram-native_0.4.8_x64-setup.exe" },
-    mac: { url: rel("Timon2306/oxigram", "v0.4.8", "oxigram-macos-apple-silicon-Oxigram_0.4.8_aarch64.dmg"), file: "oxigram-macos-apple-silicon-Oxigram_0.4.8_aarch64.dmg" },
+    win: { url: rel("Timon2306/oxigram", "v0.5.6", "oxigram-windows-x64-oxigram-native_0.5.6_x64-setup.exe"), file: "oxigram-windows-x64-oxigram-native_0.5.6_x64-setup.exe" },
+    mac: { url: rel("Timon2306/oxigram", "v0.5.6", "oxigram-macos-apple-silicon-Oxigram_0.5.6_aarch64.dmg"), file: "oxigram-macos-apple-silicon-Oxigram_0.5.6_aarch64.dmg" },
     shots: ["shots/oxigram/win-1.webp", "shots/oxigram/win-2.webp", "shots/oxigram/win-3.webp"]
   },
   {
@@ -362,7 +362,7 @@ const APPS = [
     about: "Современный клинер на WinUI 3: удаляет временные файлы, кэши браузеров и логи, понимает формат winapp2.ini от сообщества. Без рекламы, допродаж и «оптимизации реестра», которой не существует.",
     tags: ["очистка", "ccleaner", "open source"],
     url: `${GH}/builtbybel/FluentCleaner`,
-    win: { url: rel("builtbybel/FluentCleaner", "26.12.26", "FluentCleaner-win-x64.zip"), file: "FluentCleaner-win-x64.zip" },
+    win: { url: rel("builtbybel/FluentCleaner", "26.12.27", "FluentCleaner-win-x64.zip"), file: "FluentCleaner-win-x64.zip" },
     mac: null, macAlt: { name: "OnyX", url: "https://titanium-software.fr/en/onyx.html" },
     shots: ["shots/fluentcleaner/win-1.png"]
   },
@@ -373,7 +373,7 @@ const APPS = [
     note: "Windows-версия уже стабильная, а сборка для macOS собрана сообществом, помечена UNOFFICIAL и отстаёт от неё.",
     tags: ["youtube", "rust", "open source"],
     url: `${GH}/Avaneesh-Inamdar/Stream-Tube-Desktop`,
-    win: { url: rel("Avaneesh-Inamdar/Stream-Tube-Desktop", "v1.2.0", "StreamTube-1.2.0-setup.exe"), file: "StreamTube-1.2.0-setup.exe" },
+    win: { url: rel("Avaneesh-Inamdar/Stream-Tube-Desktop", "v1.2.5", "StreamTube-1.2.5-setup.exe"), file: "StreamTube-1.2.5-setup.exe" },
     mac: { url: rel("Avaneesh-Inamdar/Stream-Tube-Desktop", "v0.7.7-alpha", "StreamTube-0.7.7-alpha-macos-arm64-UNOFFICIAL.zip"), file: "StreamTube-0.7.7-alpha-macos-arm64-UNOFFICIAL.zip" },
     shots: ["shots/streamtube/win-1.png", "shots/streamtube/win-2.png"]
   },
@@ -394,8 +394,8 @@ const APPS = [
     note: "На телефон нужен APK из того же релиза (PhoneBox-0.9.29.apk), ссылка на странице релизов.",
     tags: ["android", "панель", "open source"],
     url: `${GH}/ersinkoc/phonebox`,
-    win: { url: rel("ersinkoc/phonebox", "v0.13.0", "PhoneBoxAgent-0.13.0-win-x64.zip"), file: "PhoneBoxAgent-0.13.0-win-x64.zip" },
-    mac: { url: rel("ersinkoc/phonebox", "v0.13.0", "PhoneBoxAgent-0.13.0-osx-arm64.zip"), file: "PhoneBoxAgent-0.13.0-osx-arm64.zip" },
+    win: { url: rel("ersinkoc/phonebox", "v0.13.5", "PhoneBoxAgent-0.13.5-win-x64.zip"), file: "PhoneBoxAgent-0.13.5-win-x64.zip" },
+    mac: { url: rel("ersinkoc/phonebox", "v0.13.5", "PhoneBoxAgent-0.13.5-osx-arm64.zip"), file: "PhoneBoxAgent-0.13.5-osx-arm64.zip" },
     shots: ["shots/phonebox/win-1.png", "shots/phonebox/win-2.png", "shots/phonebox/win-3.png", "shots/phonebox/win-4.png"]
   },
   {
@@ -470,8 +470,8 @@ const APPS = [
     note: "При первом запуске попросит установить корневой сертификат — без него не видно HTTPS. Сертификат создаётся на твоём компьютере и никуда не отправляется.",
     tags: ["реклама", "приватность", "open source"],
     url: "https://irbis.sh/zen/",
-    win: { url: rel("irbis-sh/zen-desktop", "v0.31.2", "Zen-amd64-installer.exe"), file: "Zen-amd64-installer.exe" },
-    mac: { url: rel("irbis-sh/zen-desktop", "v0.31.2", "Zen-arm64.dmg"), file: "Zen-arm64.dmg" },
+    win: { url: rel("irbis-sh/zen-desktop", "v0.32.0", "Zen-amd64-installer.exe"), file: "Zen-amd64-installer.exe" },
+    mac: { url: rel("irbis-sh/zen-desktop", "v0.32.0", "Zen-arm64.dmg"), file: "Zen-arm64.dmg" },
     shots: ["shots/zen/win-1.png", "shots/zen/win-2.png"]
   },
   {
@@ -480,7 +480,7 @@ const APPS = [
     about: "Список файлов, значки, превью и контекстное меню считаются в отдельных потоках, поэтому папка на 100 000 файлов или сетевой диск не подвешивают окно. Вкладки, две панели рядом, архивы как папки, поиск по индексу имён, пакетное переименование, отмена действий и собственный движок копирования — на мелких файлах заметно быстрее проводника.",
     tags: ["файлы", "проводник", "rust"],
     url: "https://rustyfiles.com",
-    win: { url: rel("gelenmedya/rustyfiles", "v1.3.4", "rustyfiles-win-Setup.exe"), file: "rustyfiles-win-Setup.exe" },
+    win: { url: rel("gelenmedya/rustyfiles", "v1.3.5", "rustyfiles-win-Setup.exe"), file: "rustyfiles-win-Setup.exe" },
     mac: { url: rel("gelenmedya/rustyfiles", "v1.3.4", "rustyfiles-mac.dmg"), file: "rustyfiles-mac.dmg" },
     shots: ["shots/rustyfiles/win-2.png", "shots/rustyfiles/win-3.png", "shots/rustyfiles/win-1.png"]
   },

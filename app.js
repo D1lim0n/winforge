@@ -20,7 +20,7 @@ const APPS = [
     about: "Слой поверх обоев: погода, музыка, загрузка CPU, часы — всё описывается текстовыми скинами, которые можно править или скачать у сообщества.",
     tags: ["виджеты", "скины", "desktop"],
     url: "https://www.rainmeter.net/",
-    win: { url: rel("rainmeter/rainmeter", "v5.0.3.5430", "Rainmeter-5.0.3.exe"), file: "Rainmeter-5.0.3.exe" },
+    win: { url: rel("rainmeter/rainmeter", "v5.0.4.5450", "Rainmeter-5.0.4.exe"), file: "Rainmeter-5.0.4.exe" },
     mac: null, macAlt: { name: "Übersicht", url: "https://tracesof.net/uebersicht/" },
     shots: ["shots/rainmeter/win-1.png", "shots/rainmeter/win-2.png", "shots/rainmeter/win-3.png"]
   },
@@ -362,7 +362,7 @@ const APPS = [
     about: "Современный клинер на WinUI 3: удаляет временные файлы, кэши браузеров и логи, понимает формат winapp2.ini от сообщества. Без рекламы, допродаж и «оптимизации реестра», которой не существует.",
     tags: ["очистка", "ccleaner", "open source"],
     url: `${GH}/builtbybel/FluentCleaner`,
-    win: { url: rel("builtbybel/FluentCleaner", "27.01.01", "FluentCleaner-win-x64.zip"), file: "FluentCleaner-win-x64.zip" },
+    win: { url: rel("builtbybel/FluentCleaner", "27.01.02", "FluentCleaner-win-x64.zip"), file: "FluentCleaner-win-x64.zip" },
     mac: null, macAlt: { name: "OnyX", url: "https://titanium-software.fr/en/onyx.html" },
     shots: ["shots/fluentcleaner/win-1.png"]
   },
@@ -394,8 +394,8 @@ const APPS = [
     note: "На телефон нужен APK из того же релиза (PhoneBox-0.9.29.apk), ссылка на странице релизов.",
     tags: ["android", "панель", "open source"],
     url: `${GH}/ersinkoc/phonebox`,
-    win: { url: rel("ersinkoc/phonebox", "v0.13.10", "PhoneBoxAgent-0.13.10-win-x64.zip"), file: "PhoneBoxAgent-0.13.10-win-x64.zip" },
-    mac: { url: rel("ersinkoc/phonebox", "v0.13.10", "PhoneBoxAgent-0.13.10-osx-arm64.zip"), file: "PhoneBoxAgent-0.13.10-osx-arm64.zip" },
+    win: { url: rel("ersinkoc/phonebox", "v0.13.11", "PhoneBoxAgent-0.13.11-win-x64.zip"), file: "PhoneBoxAgent-0.13.11-win-x64.zip" },
+    mac: { url: rel("ersinkoc/phonebox", "v0.13.11", "PhoneBoxAgent-0.13.11-osx-arm64.zip"), file: "PhoneBoxAgent-0.13.11-osx-arm64.zip" },
     shots: ["shots/phonebox/win-1.png", "shots/phonebox/win-2.png", "shots/phonebox/win-3.png", "shots/phonebox/win-4.png"]
   },
   {
@@ -459,8 +459,8 @@ const APPS = [
     note: "Есть портативная сборка. Расширение для Chrome и Firefox — отдельными архивами на той же странице релиза.",
     tags: ["загрузки", "браузер", "open source"],
     url: "https://prismdl.site",
-    win: { url: rel("FortoGraphy/prism-download-manager", "v1.4.5", "Prism_1.4.5_x64-setup.exe"), file: "Prism_1.4.5_x64-setup.exe" },
-    mac: { url: rel("FortoGraphy/prism-download-manager", "v1.4.5", "Prism_1.4.5_aarch64.dmg"), file: "Prism_1.4.5_aarch64.dmg" },
+    win: { url: rel("FortoGraphy/prism-download-manager", "v1.4.6", "Prism_1.4.6_x64-setup.exe"), file: "Prism_1.4.6_x64-setup.exe" },
+    mac: { url: rel("FortoGraphy/prism-download-manager", "v1.4.6", "Prism_1.4.6_aarch64.dmg"), file: "Prism_1.4.6_aarch64.dmg" },
     shots: ["shots/prism/win-1.png", "shots/prism/win-2.png", "shots/prism/win-3.png"]
   },
   {
